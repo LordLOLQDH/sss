@@ -1,6 +1,6 @@
 {
   "name": "SchoolServer Security",
-  "version": "3.2",
+  "version": "4.0",
   "channel": "stable",
-  "notes": "SSS 3.2 ergänzt einen Einrichtungsassistenten für Privatpersonen und Schulen: Scanordner und Prüfintervall wählen, lokale KI optional aktivieren, Autostart optional. Ein Startskript richtet eine private Python-Umgebung ohne Administratorrechte ein. Schulserver ist nicht erforderlich; eine Serveranbindung ist noch nicht enthalten."
+  "notes": "SSS 4.0: neues dunkles Design mit Sicherheitsstatus, überarbeitete Erkennungs-Engine mit Punktesystem (Doppelendungen, getarnte Programme, erweiterte Skriptmuster), Review- und Quarantäne-Funde in der Tabelle, CSV-Bericht, Fehlerbehebungen und neue Tests."
 }

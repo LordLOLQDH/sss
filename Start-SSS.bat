@@ -4,6 +4,7 @@ title SchoolServer Security - Einrichtung
 cd /d "%~dp0"
 set "APP_INSTALL=%LOCALAPPDATA%\Programs\SchoolServer Security"
 set "VENV=%APP_INSTALL%\.venv"
+set "DATA_HOME=%LOCALAPPDATA%\SchoolServer Security"
 set "PY_CMD=py -3"
 where py >nul 2>nul
 if errorlevel 1 set "PY_CMD=python"

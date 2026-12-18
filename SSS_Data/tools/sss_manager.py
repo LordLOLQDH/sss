@@ -14,7 +14,7 @@ import tkinter as tk
 from tkinter import ttk, messagebox
 
 APP_NAME = "SchoolServer Security"
-RELEASE_ZIP = "https://github.com/LordLOLQDH/sss/releases/download/latest/SSS-Windows-Python.zip"
+RELEASE_ZIP = "https://github.com/LordLOLQDH/sss/releases/download/latest/SSS-Windows.zip"
 VERSION_URL = "https://raw.githubusercontent.com/LordLOLQDH/sss/main/SSS_Data/version.json"
 LOCAL = Path(os.environ.get("LOCALAPPDATA", str(Path.home())))
 ROAMING = Path(os.environ.get("APPDATA", str(Path.home())))
