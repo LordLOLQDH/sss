@@ -14,6 +14,26 @@
 .mark{border-radius:11px}.button{border-radius:11px}.introbox{border:1px solid #dce9dc;border-left:4px solid var(--green);border-radius:15px}.side{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:18px}.side a{border-radius:8px;padding:7px 9px}.side a:hover{background:#eaf2e9;text-decoration:none}.doc-section{padding:0 0 38px}.code{border-radius:14px}.callout{border:1px solid #efe3c6;border-left:4px solid #c99a42;border-radius:13px}.linkcard{border-radius:15px;background:#fff;box-shadow:0 4px 16px rgba(28,48,35,.035);transition:transform .18s,box-shadow .18s}.linkcard:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(28,48,35,.08);text-decoration:none}.doc-section ul li::marker,.doc-section ol li::marker{color:var(--green)}
 @media(max-width:760px){.side{border-radius:14px}.introbox{border-radius:13px}.linkcard{border-radius:13px}}
 
+
+/* Dark green SSS visual system, matching the homepage */
+:root{--paper:#111d16;--bg:#0b1410;--ink:#e6f1ea;--muted:#8ea699;--line:#223629;--green:#3ddc84;--green-dark:#3ddc84;--green-pale:#15251c;--dark:#08100c}
+body{background:var(--bg);color:var(--ink)}
+body:before{content:"";position:fixed;inset:0;background:radial-gradient(900px 500px at 80% -10%,#1fae6830,transparent 60%),radial-gradient(700px 500px at -10% 30%,#2a6bd01c,transparent 60%);pointer-events:none;z-index:-1}
+.top{background:#0b1410dc;border-color:var(--line)}
+.hero{background:radial-gradient(700px 260px at 80% 0,#1fae6820,transparent 70%),transparent}
+.hero p,.doc-section p,.doc-section li,.side a,.linkcard span{color:var(--muted)}
+.side,.introbox,.linkcard{background:var(--panel);border-color:var(--line);border-radius:16px}
+.introbox{border-left:4px solid var(--green)}
+.button{background:linear-gradient(90deg,#1fae68,#3ddc84);color:#04170d;border-radius:11px}
+.doc-section{border-color:var(--line)}
+.doc-section h2{color:var(--ink)}
+.code{background:#08100c;border:1px solid var(--line);border-radius:14px;color:#bcd0c4}
+.callout{background:#f0b35a12;border:1px solid #7d6130;border-left:4px solid #c99a42;border-radius:13px;color:#e8c98e}
+.linkcard{transition:transform .2s,border-color .2s}
+.linkcard:hover{transform:translateY(-2px);border-color:#2f8f5b;text-decoration:none}
+footer{background:#08100c;color:var(--muted);border-top:1px solid var(--line)}
+footer a{color:var(--green)}
+@media(max-width:760px){.side{background:var(--panel);border-radius:14px}}
 </style>
 </head>
 <body>
